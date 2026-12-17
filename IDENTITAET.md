@@ -31,4 +31,4 @@ Das Logo ist der Schriftzug „A.R.C.H.E.“. Es gibt kein separates Bildzeichen
 | Name, Bedeutung, Bereiche | Standorte von Einrichtungen |
 | Produkte, Kataloge, Anleitungen | Lager und Bestände mit Ort |
 | Platinen, Druckvorlagen, Fertigungsdaten | Mitglieder, Kontakte, Anzahl |
-| diese Standards | Zugänge, Pläne für den Ernstfall |
+| Standards | Zugänge, Pläne für den Ernstfall |
