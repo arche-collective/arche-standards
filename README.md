@@ -4,7 +4,7 @@
 
 Dieses Repository ist die verbindliche Referenz für alles, was unter dem Namen A.R.C.H.E. entsteht: Dokumente, Platinen, Geräte, Dateien.
 
-> Regel: Vor jeder neuen Datei hier nachsehen – Design, Namen, Register. Nicht davon abweichen. Abweichungen werden zuerst hier geändert, dann umgesetzt.
+> Regel: Vor der Veröffentlichung jeder neuen Datei einen Abgleich durchführen – Design, Namen, Register. Abweichungen korrigieren. Änderungen der Standards werden zunächst hier geändert, danach umgesetzt.
 
 | Datei | Inhalt |
 | --- | --- |
