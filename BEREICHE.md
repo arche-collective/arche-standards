@@ -19,7 +19,7 @@
 | Bereich | Aufgabe | Status |
 | --- | --- | --- |
 | Power Systems | Stromversorgung, Schutz, Laden, Notstrom | festgelegt |
-| Defence Systems | Erkennung und Überwachung, passive Funk- und Sensortechnik; nur Empfang | festgelegt |
+| Defence Systems | Erkennung und Überwachung, passive Funk- und Sensortechnik| festgelegt |
 | Fabrication | Werkstatt-, Fertigungs- und Laborgeräte | festgelegt |
 | RF Systems | Funk, Antennen, Mesh-Netze | vorgeschlagen |
 
