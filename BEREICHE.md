@@ -9,7 +9,7 @@
 
 ## Regeln
 
-- Kürzel leiten sich aus der Funktion ab, nie zufällig.
+- Kürzel leiten sich aus der Funktion ab und werden nicht zufällig gewählt.
 - Modellnummer steigt bei grundlegend neuer Bauart (PG-1 → PG-2).
 - Version steigt bei Überarbeitungen (PG-1 v2 → v3); alte Fassungen behalten ihren Namen.
 - Jedes Kürzel nur einmal, bereichsübergreifend.
