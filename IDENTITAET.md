@@ -7,12 +7,13 @@
 | Buchstabe | Englisch | Bedeutung |
 | --- | --- | --- |
 | A | Anonymous | Die Sache steht im Vordergrund, nicht die Person. |
-| R | Resilience | Widerstandskraft: Störungen aushalten und weiterarbeiten. |
+| R | Resilience | Belastungen tragen, sich anpassen und schnell wieder handlungsfähig sein. |
 | C | Collective | Eine Gemeinschaft, die Wissen, Mittel und Arbeit teilt. |
 | H | Help | Hilfe für andere ist der Zweck, nicht der Nebeneffekt. |
 | E | Emergencies | Ausgelegt für den Ernstfall, wenn gewohnte Strukturen ausfallen. |
 
 Voller Name: **Anonymous Resilience Collective for Help in Emergencies**
+
 Deutsche Kurzbeschreibung: anonymes Resilienz-Netzwerk
 
 ## Herkunft
