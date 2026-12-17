@@ -25,5 +25,5 @@ Jedes Dokument trägt den Schriftzug A.R.C.H.E. bzw. den Satz „Eine Ausgabe vo
 | Übersicht | Bereiche, Produkte, Regeln |
 | Katalog | Bauteile mit Kennwerten, Anschlüssen, Einsatz, Herkunft, Alternativen, Warnhinweis |
 | Bauanleitung | Funktion, Teileliste, Bestückung, Anschluss, Test |
-| Druckvorlage | je eine A4-Seite, zwei Versuche je Lage, 50-mm-Prüfbalken, sonst nichts |
+| Druckvorlage | je eine A4-Seite, zwei Versuche je Lage, 50-mm-Prüfbalken|
 | Anleitung | Verfahren Schritt für Schritt mit Sicherheitshinweisen |
