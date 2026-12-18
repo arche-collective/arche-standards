@@ -48,6 +48,15 @@ arche-public/
 - Fachbegriffe einheitlich verwenden; Abkürzungen beim ersten Auftreten erklären.
 - Jede Datei wird vor der Veröffentlichung auf Standard und Formulierung geprüft.
 
+## Metadaten
+
+Vor der Veröffentlichung werden alle Metadaten entfernt:
+
+- PDF: nur Titel und Autor „A.R.C.H.E.“; keine Software-, Datums- oder XMP-Angaben.
+- Fotos: EXIF-Daten (Ort, Gerät, Zeit) entfernen, auf das Objekt zuschneiden; keine Personen, Hände nur soweit unvermeidbar, keine erkennbaren Räume oder Orte.
+- Archive (Zip): einheitliches Datum, Gerber-Kopfzeile `A.R.C.H.E.` statt Programmname.
+- Commits nur über das Konto arche-steward mit der GitHub-noreply-Adresse.
+
 ## Dokumentarten
 
 | Art | Inhalt |

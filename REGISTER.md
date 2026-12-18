@@ -38,6 +38,7 @@ Ersetzt: AG-1-v1-Druck.pdf, AG-1-Schwenktakt-v1-Gerber.zip (Entwürfe).
 
 | Datei | Version | Ausgabe | Inhalt |
 | --- | --- | --- | --- |
+| ARCHE-Platinenfertigung-v1.pdf | v1 | 12/2026 | Platinenfertigung im Tonertransferverfahren, Ersatzmaterialien |
 | ARCHE-Aetzmittel-v1.pdf | v1 | 12/2026 | Eisen(III)-chlorid herstellen und regenerieren |
 
 Ersetzt: Eisen3-chlorid-Herstellung-v1.pdf.
@@ -46,7 +47,6 @@ Ersetzt: Eisen3-chlorid-Herstellung-v1.pdf.
 
 | Dokument | Hinweis |
 | --- | --- |
-| Platinenherstellung zu Hause – Gesamtanleitung | in Arbeit, Kennzeichnung und Design nachrüsten |
 | Anschlüsse und Datenkabel – Belegungen und DIY-Adapter | in Arbeit, Kennzeichnung und Design nachrüsten |
 | Schutzschaltung ZK-SJ20 (Webseite) | durch PG-1-v3-Bauanleitung abgedeckt |
 
